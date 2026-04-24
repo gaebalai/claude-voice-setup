@@ -1,0 +1,37 @@
+{
+  "name": "claude-voice-setup",
+  "version": "0.1.0",
+  "description": "Claude Code 음성 입력 도구 설치 및 연동 자동화 CLI (macOS/Windows)",
+  "bin": {
+    "claude-voice-setup": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node ./bin/cli.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "voice",
+    "dictation",
+    "wispr-flow",
+    "superwhisper",
+    "voiceink",
+    "korean"
+  ],
+  "author": "Jaewoo Kim by gaebalai",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^5.3.8",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "templates/",
+    "README.md"
+  ]
+}
